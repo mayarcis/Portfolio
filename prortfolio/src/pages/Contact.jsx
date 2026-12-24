@@ -6,7 +6,6 @@ import {
     Button,
     Container
 } from "@mui/material";
-import Header from "../shared/Header";
 import SendIcon from "@mui/icons-material/Send";
 import EmailIcon from "@mui/icons-material/Email";
 import GitHubIcon from "@mui/icons-material/GitHub";
@@ -18,7 +17,7 @@ export default function Contact() {
 
     return (
         <>
-            <Header />
+            
 
             <Box sx={{
                 bgcolor: "#080808",

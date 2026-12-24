@@ -32,7 +32,7 @@ export default function Cards() {
                 textAlign: "left",
                 fontSize: "18px",
                 fontWeight: "bold",
-                mb: 3
+                
             }}>
                 What I Have
                 <ArrowDownwardIcon/>
@@ -64,7 +64,7 @@ export default function Cards() {
                     <CardContent sx={{ textAlign: "left" }}>
                         <WebIcon sx={{ color: "#7c2807", fontSize: 35 }} />
 
-                        <Typography variant="h5" sx={{ mt: 2, mb: 1 }}>
+                        <Typography variant="h5" sx={{ m: 2,}}>
                             SDK Jordan
                         </Typography>
 

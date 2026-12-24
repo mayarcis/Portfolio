@@ -4,10 +4,12 @@ import PageviewIcon from '@mui/icons-material/Pageview';
 
 export default function Hero() {
     return (
+        <>
+        <br/><br/><br/>
         <Box sx={{ bgcolor: "#0b0b0b", color: "white", minHeight: "100vh" }}>
             <Container sx={{ py: 4 }}>
 
-                {/* Hero Section */}
+               
                 <Box sx={{
                     display: "flex",
                     alignItems: "center",
@@ -81,5 +83,6 @@ export default function Hero() {
 
             </Container>
         </Box>
+        </>
     );
 }
