@@ -55,8 +55,8 @@ export default function Header() {
                             Home
                         </Button>
 
-                        <Button onClick={() => navigate("/projects")} sx={linkStyle}>
-                            Projects
+                        <Button href="/#projects" sx={linkStyle}>
+                        projects
                         </Button>
 
                         <Button href="/#about" sx={linkStyle}>
