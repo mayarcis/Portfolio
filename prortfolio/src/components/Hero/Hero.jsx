@@ -1,25 +1,23 @@
 
 import { Box, Button, Container, Divider, Typography } from "@mui/material";
 import PageviewIcon from '@mui/icons-material/Pageview';
+import RotatingMascot from "./RotatingMascot";
 
 export default function Hero() {
     return (
-        <>
-        <br/><br/><br/>
         <Box sx={{ bgcolor: "#0b0b0b", color: "white", minHeight: "100vh" }}>
             <Container sx={{ py: 4 }}>
 
-               
                 <Box sx={{
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "space-between",
-                    
                     gap: 5,
-                    p: 3
+                    p: 3,
+                    flexWrap: "wrap"
                 }}>
 
-                    <Box sx={{ textAlign: "left", flex: 1 }}>
+                    <Box sx={{ textAlign: "left", flex: 1, minWidth: "280px" }}>
                         <Typography sx={{ color: "#7c2807" }}>
                             Available for work
                         </Typography>
@@ -45,9 +43,8 @@ export default function Hero() {
                                     "&:hover": { bgcolor: "#ddd" }
                                 }}
                             >
-                                
                                 View my work
-                                <PageviewIcon/>
+                                <PageviewIcon />
                             </Button>
 
                             <Button
@@ -64,25 +61,19 @@ export default function Hero() {
                         </Box>
                     </Box>
 
-                    <Box
-                        component="img"
-                        src="image.jpg"
-                        alt="Profile"
-                        sx={{
-                            width: "250px",
-                            height: "300px",
-                            objectFit: "cover",
-                            borderRadius: "15px"
-                        }}
-                    />
+                    <Box sx={{
+                        width: "350px",
+                        height: "400px",
+                        maxWidth: "100%"
+                    }}>
+                        <RotatingMascot />
+                    </Box>
+
                 </Box>
 
-               
                 <Divider sx={{ borderColor: "#252525", my: 7 }} />
-
 
             </Container>
         </Box>
-        </>
     );
 }

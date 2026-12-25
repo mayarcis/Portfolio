@@ -10,8 +10,8 @@ export default function Home() {
         <>
             <Header />
             <Box id="home"><Hero /></Box>
-            <Box id="projects"><Cards /></Box>
-            <Box id="contact"><Contact /></Box>
+            
+            
             <Footer />
         </>
     )
