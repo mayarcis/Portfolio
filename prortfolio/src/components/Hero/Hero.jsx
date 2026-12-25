@@ -1,91 +1,125 @@
-
 import { Box, Button, Container, Divider, Typography } from "@mui/material";
-import PageviewIcon from "@mui/icons-material/Pageview";
+import NorthEastIcon from "@mui/icons-material/NorthEast";
+import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import RotatingMascot from "./RotatingMascot";
+import ArrowUpwardIcon from '@mui/icons-material/ArrowUpward';
 
 export default function Hero() {
+    const mainColor = "#780418";
+
     return (
         <Box sx={{
-            bgcolor: "#0b0b0b",
+            bgcolor: "#0b0c10",
             color: "white",
             minHeight: "100vh",
             width: "100%",
             overflow: "hidden"
         }}>
-            <Container sx={{ py: 5 }}>
+
+            <Container maxWidth="lg" sx={{ pt: 14, pb: 5 }}>
 
                 <Box sx={{
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "space-between",
                     gap: 5,
-                    p: 3,
-                    flexWrap: "wrap",
-                    boxSizing: "border-box"
+                    flexWrap: "wrap"
                 }}>
 
-                    <Box sx={{
-                        textAlign: "left",
-                        flex: "1 1 280px",
-                        minWidth: 0,
-                        width: "100%"
-                    }}>
-                        <Typography sx={{ color: "#7c2807" }}>
-                            Available for work
+
+                    <Box sx={{ flex: "1 ", minWidth: 0, textAlign: "left" }}>
+
+                        <Box sx={{ display: "flex", alignItems: "center", gap: 1.5, mb: 4 }}>
+                            <Box sx={{
+                                width: "9px",
+                                height: "9px",
+                                borderRadius: "50%",
+                                bgcolor: mainColor
+                            }} />
+                            <Typography sx={{
+                                color: "#9ca3af",
+                                fontSize: "14px",
+                                fontFamily: "monospace"
+                            }}>
+                                Available for Learn ~ Based in Jordan.
+                            </Typography>
+                        </Box>
+
+                        <Typography
+                            component="h1"
+                            sx={{
+                                fontSize: "80px",
+                                fontWeight: "bold",
+                                lineHeight: 0.8,
+
+                            }}
+                        >
+                            Small steps
+                            <span style={{ color: mainColor }}> big things</span>
+                            <br />
+                            ahead
                         </Typography>
 
                         <Typography sx={{
-                            fontSize: "40px",
-                            fontWeight: "bold"
+                            mt: 4,
+                            maxWidth: "560px",
+                            color: "#9ca3af",
+                            fontSize: "15px",
+                            textAlign: "left"
                         }}>
-                            Hi, I'm <span style={{ color: "#7c2807" }}>Mayar</span>
+                            I'm Mayar, a student at Yarmouk University. I started from the
+                            very first step, and now I'm training in Full Stack Web
+                            Development at
+                            <span style={{ color: mainColor }}> SDK Jordan</span>, with a
+                            clear goal and a passion for discovering new things.
                         </Typography>
 
-                        <Typography sx={{ lineHeight: 1.8 }}>
-                            I'm a student at Yarmouk University.<br />
-                            Learning Full Stack Web Development at
-                            <span style={{ color: "#7c2807" }}> SDK Jordan</span><br />
-                            Fast learner and always trying new things.
-                        </Typography>
-
-                        <Box sx={{
-                            mt: 3,
-                            display: "flex",
-                            gap: 2,
-                            flexWrap: "wrap"
-                        }}>
+                        <Box sx={{ mt: 5, display: "flex", gap: 2, flexWrap: "wrap" }}>
                             <Button
                                 variant="contained"
+                                 href="#project"
                                 sx={{
-                                    bgcolor: "#7c2807",
+                                    bgcolor: mainColor,
                                     color: "white",
-                                    borderRadius: "30px",
-                                    "&:hover": { bgcolor: "#963b18" }
+                                    textTransform: "none",
+                                    fontFamily: "Poppins, sans-serif",
+                                    fontSize: "14px",
+                                    p: 1.5,
+                                    minWidth: "160px",
+                                    borderRadius: "8px",
+                                   
+                                    "&:hover": { bgcolor: "#96061f" }
                                 }}
                             >
-                                View my work
-                                <PageviewIcon sx={{ ml: 1 }} />
+                                View my work<ArrowUpwardIcon/>
                             </Button>
 
                             <Button
                                 variant="outlined"
+                                herf='#Contact'
                                 sx={{
                                     color: "white",
-                                    borderColor: "#444",
-                                    borderRadius: "30px",
+                                    borderColor: "#2a2d35",
+                                    textTransform: "none",
+                                    fontFamily: "Poppins, sans-serif",
+                                    fontSize: "14px",
+                                    fontWeight: 500,
+                                    p: 1.5,
+                                    minWidth: "160px",
+                                    borderRadius: "8px",
                                     "&:hover": { borderColor: "white" }
                                 }}
                             >
-                                Get in touch
+                                Get in touch<ArrowForwardIcon />
                             </Button>
                         </Box>
                     </Box>
 
+
                     <Box sx={{
-                        width: "350px",
-                        height: "400px",
+                        width: "420px",
+                        height: "480px",
                         maxWidth: "100%",
-                        flexShrink: 1,
                         mx: "auto"
                     }}>
                         <RotatingMascot />
