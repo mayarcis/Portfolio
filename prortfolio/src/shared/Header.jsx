@@ -11,16 +11,22 @@ export default function Header() {
     const { currentUser, logout } = useAuth();
 
     return (
-        <AppBar position="fixed" sx={{
-            bgcolor: "#0a0a0a",
-            borderRadius: "0px 0px 15px 15px", 
-        }}>
-            <Toolbar sx={{
-                display: "flex",
-                justifyContent: "space-between",
-                gap: 2,
-                
-            }}>
+        <AppBar
+            position="fixed"
+            sx={{
+                bgcolor: "#0a0a0a",
+                borderRadius: "0px 0px 15px 15px",
+            }}
+        >
+            <Toolbar
+                sx={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    flexWrap: "wrap",
+                    gap: 2,
+                    py: 2
+                }}
+            >
 
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
                     <Box sx={{
@@ -34,7 +40,7 @@ export default function Header() {
                     </Box>
 
                     <Box>
-                        <Typography sx={{ fontSize: "21px", fontWeight: "bold",}}>
+                        <Typography sx={{ fontSize: "21px", fontWeight: "bold" }}>
                             <span style={{ color: "#7c2807" }}>Going</span>
                             <span style={{ color: "white" }}> Up</span>
                         </Typography>
@@ -47,29 +53,37 @@ export default function Header() {
 
                 <Box sx={{
                     display: "flex",
+                    flexWrap: "wrap",
+                    justifyContent: "center",
                     gap: 1,
                     bgcolor: "#181818",
                     border: "1px solid #292929",
                     borderRadius: "30px",
-                    p:1
+                    p: 1
                 }}>
-                    <Button href="#projects" sx={{
+                    <Button onClick={() => navigate("/projects")} sx={{
                         color: "#ccc",
                         textTransform: "none",
                         "&:hover": { bgcolor: "#492315", borderRadius: "25px" }
-                    }}>Projects</Button>
+                    }}>
+                        Projects
+                    </Button>
 
                     <Button href="#about" sx={{
                         color: "#ccc",
                         textTransform: "none",
                         "&:hover": { bgcolor: "#492315", borderRadius: "25px" }
-                    }}>About</Button>
+                    }}>
+                        About
+                    </Button>
 
-                    <Button href="#contact" sx={{
+                    <Button href="#Contact" sx={{
                         color: "#ccc",
                         textTransform: "none",
                         "&:hover": { bgcolor: "#492315", borderRadius: "25px" }
-                    }}>Contact</Button>
+                    }}>
+                        Contact
+                    </Button>
                 </Box>
 
                 {!currentUser || Object.keys(currentUser).length === 0 ? (

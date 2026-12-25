@@ -3,7 +3,7 @@ import Home from "./pages/Home";
 import Login from "../Auth/Login"
 import Register from "../Auth/Register";
 import { Toaster } from "react-hot-toast";
-import Contact from "./pages/Contact";
+import Projects from "./components/Projects/Projects";
 function App() {
   return (
         <>
@@ -13,7 +13,7 @@ function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/register" element={<Register />} />
-                <Route path="/Contact" element={<Contact/>} />
+                <Route path="/projects" element={<Projects/>} />
 
             </Routes>
         </>

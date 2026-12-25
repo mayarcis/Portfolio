@@ -7,6 +7,7 @@ import Contact from "./Contact"
 import About from "./About";
 import Skills from "../components/Skills/Skills"
 
+
 export default function Home() {
     return (
         <>
@@ -15,7 +16,8 @@ export default function Home() {
             <Box id="home"><Hero /></Box>
             <Box id="#about"><About/></Box>
             <Skills />
-            <Box id="#contact"><Contact/></Box>
+            
+            <Box id="#Contact"><Contact/></Box>
             
             <Footer />
         </>

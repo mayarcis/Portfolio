@@ -1,4 +1,3 @@
-
 import {
     Box,
     Typography,
@@ -81,7 +80,7 @@ export default function Contact() {
                                             EMAIL
                                         </Typography>
                                         <Typography>
-                                            mayartashtoush74@gmail.com
+                                            mayartashtoush74
                                         </Typography>
                                     </Box>
                                 </Box>
@@ -114,7 +113,7 @@ export default function Contact() {
                                             LINKEDIN
                                         </Typography>
                                         <Typography sx={{ fontSize: "14px" }}>
-                                            https://www.linkedin.com/in/mayar-al-tashatsha-a96479390/
+                                            mayar-al-tashatsha
                                         </Typography>
                                     </Box>
                                 </Box>
