@@ -6,6 +6,7 @@ import Footer from "../shared/Footer"
 import Contact from "./Contact"
 import About from "./About";
 import Skills from "../components/Skills/Skills"
+import Projects from "../components/Projects/Projects"
 
 
 export default function Home() {
@@ -15,11 +16,13 @@ export default function Home() {
             
             <Box id="home"><Hero /></Box>
             <Box id="#about"><About/></Box>
+            <Box id="#projeact"><Projects/><Box/>
             <Skills />
             
             <Box id="#Contact"><Contact/></Box>
             
             <Footer />
+        </Box>
         </>
     )
 }
